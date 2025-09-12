@@ -16,7 +16,7 @@ function RowList() {
       <Row title="Horror Movies" fetchUrl={requests.fetchHorrorMovies} />
       <Row title="Romance Movies" fetchUrl={requests.fetchRomanceMovies} />
       <Row title="Tv Shows" fetchUrl={requests.fetchTvShow} />
-      {/* <Row title="Documentaries" fetchUrl={requests.fetchDocumenteries} /> */}
+      <Row title="Documentaries" fetchUrl={requests.fetchDocumentaries} />
     </>
   );
 }
