@@ -2,7 +2,93 @@
   "hash": "9ab6ddd7",
   "configHash": "58fda1ca",
   "lockfileHash": "c786d95d",
-  "browserHash": "840872f9",
-  "optimized": {},
-  "chunks": {}
+  "browserHash": "646aa201",
+  "optimized": {
+    "react": {
+      "src": "../../node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "f83cea35",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "5c5a5710",
+      "needsInterop": true
+    },
+    "@mui/icons-material/Facebook": {
+      "src": "../../node_modules/@mui/icons-material/esm/Facebook.js",
+      "file": "@mui_icons-material_Facebook.js",
+      "fileHash": "241b27fd",
+      "needsInterop": false
+    },
+    "@mui/icons-material/Instagram": {
+      "src": "../../node_modules/@mui/icons-material/esm/Instagram.js",
+      "file": "@mui_icons-material_Instagram.js",
+      "fileHash": "0709fc08",
+      "needsInterop": false
+    },
+    "@mui/icons-material/YouTube": {
+      "src": "../../node_modules/@mui/icons-material/esm/YouTube.js",
+      "file": "@mui_icons-material_YouTube.js",
+      "fileHash": "5860cf13",
+      "needsInterop": false
+    },
+    "@mui/icons-material/Search": {
+      "src": "../../node_modules/@mui/icons-material/esm/Search.js",
+      "file": "@mui_icons-material_Search.js",
+      "fileHash": "f48140d8",
+      "needsInterop": false
+    },
+    "@mui/icons-material/NotificationsNone": {
+      "src": "../../node_modules/@mui/icons-material/esm/NotificationsNone.js",
+      "file": "@mui_icons-material_NotificationsNone.js",
+      "fileHash": "de526ead",
+      "needsInterop": false
+    },
+    "@mui/icons-material/AccountBox": {
+      "src": "../../node_modules/@mui/icons-material/esm/AccountBox.js",
+      "file": "@mui_icons-material_AccountBox.js",
+      "fileHash": "a422767d",
+      "needsInterop": false
+    },
+    "@mui/icons-material/ArrowDropDown": {
+      "src": "../../node_modules/@mui/icons-material/esm/ArrowDropDown.js",
+      "file": "@mui_icons-material_ArrowDropDown.js",
+      "fileHash": "3629f5e1",
+      "needsInterop": false
+    },
+    "movie-trailer": {
+      "src": "../../node_modules/movie-trailer/index.js",
+      "file": "movie-trailer.js",
+      "fileHash": "a31a0262",
+      "needsInterop": true
+    },
+    "react-youtube": {
+      "src": "../../node_modules/react-youtube/dist/YouTube.esm.js",
+      "file": "react-youtube.js",
+      "fileHash": "20d77664",
+      "needsInterop": false
+    },
+    "axios": {
+      "src": "../../node_modules/axios/index.js",
+      "file": "axios.js",
+      "fileHash": "7c80f6e1",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-TLXF5P76": {
+      "file": "chunk-TLXF5P76.js"
+    },
+    "chunk-FWNK54VO": {
+      "file": "chunk-FWNK54VO.js"
+    },
+    "chunk-K4NLKXWU": {
+      "file": "chunk-K4NLKXWU.js"
+    },
+    "chunk-V4OQ3NZ2": {
+      "file": "chunk-V4OQ3NZ2.js"
+    }
+  }
 }
